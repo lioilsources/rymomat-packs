@@ -9,6 +9,16 @@
       "size": 22224342,
       "unpacked": 50352128,
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "lang": "en",
+      "version": 1,
+      "schema": 1,
+      "url": "https://github.com/lioilsources/rymomat-packs/releases/download/en-v1/en-v1.zip",
+      "sha256": "7d86cf83a6cb07cfe16628406901a2c14bb61c2caa0ba2c5b5519df8891db97b",
+      "size": 9313185,
+      "unpacked": 20430848,
+      "license": "CC BY-SA 4.0"
     }
   ]
 }
