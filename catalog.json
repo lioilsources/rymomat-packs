@@ -11,6 +11,16 @@
       "license": "CC BY-SA 4.0"
     },
     {
+      "lang": "de",
+      "version": 1,
+      "schema": 1,
+      "url": "https://github.com/lioilsources/rymomat-packs/releases/download/de-v1/de-v1.zip",
+      "sha256": "1275e7ba8e53a35e1ddd5177a3641530e6ad68a7e312c7054b49402c76ff0e0a",
+      "size": 8706747,
+      "unpacked": 20676608,
+      "license": "CC BY-SA 4.0"
+    },
+    {
       "lang": "en",
       "version": 1,
       "schema": 1,
@@ -18,6 +28,26 @@
       "sha256": "7d86cf83a6cb07cfe16628406901a2c14bb61c2caa0ba2c5b5519df8891db97b",
       "size": 9313185,
       "unpacked": 20430848,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "lang": "es",
+      "version": 1,
+      "schema": 1,
+      "url": "https://github.com/lioilsources/rymomat-packs/releases/download/es-v1/es-v1.zip",
+      "sha256": "96b04686597640cb51a417330fe29e41e13887769e7bc5b96168f28089321ac1",
+      "size": 3761900,
+      "unpacked": 7950336,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "lang": "pt",
+      "version": 1,
+      "schema": 1,
+      "url": "https://github.com/lioilsources/rymomat-packs/releases/download/pt-v1/pt-v1.zip",
+      "sha256": "fffb0602e505f1b056f62a55798c80c04006f68492c7adeca9145925b3fd8e53",
+      "size": 6661047,
+      "unpacked": 16007168,
       "license": "CC BY-SA 4.0"
     }
   ]
